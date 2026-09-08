@@ -10,6 +10,7 @@ This repository is intended for partner and vendor-security review. It contains 
 - [NIST CSF 2.0 evidence matrix](evidence/nist-csf-2-evidence-matrix.md)
 - [Internal audit function](evidence/internal-audit-function.md)
 - [Internal audit review record](evidence/internal-audit-review-2026-07-14.md)
+- [Public listing data-flow review record](evidence/public-listing-data-review-2026-09-08.md)
 - [Risk-management evidence](evidence/risk-management.md)
 - [Vendor-risk evidence](evidence/vendor-risk-management.md)
 - [Vendor Register](evidence/vendor-register.md)

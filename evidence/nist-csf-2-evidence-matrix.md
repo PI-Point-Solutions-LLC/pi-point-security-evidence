@@ -1,6 +1,6 @@
 # PI Point NIST CSF 2.0 Evidence Matrix
 
-Reviewed: 2026-07-14
+Reviewed: 2026-09-08 (out-of-cycle data-flow review; last full review 2026-07-14)
 
 Status rule: **Implemented** means the category outcome exists in PI Point's current profile and has mapped evidence. Continuing improvement does not make an implemented control partial. Specific staged risks are tracked separately.
 
@@ -12,16 +12,16 @@ Status rule: **Implemented** means the category outcome exists in PI Point's cur
 | GV.RM Risk Management Strategy | Implemented | [Risk management](risk-management.md), [Risk Register](risk-register.md), [Internal audit](internal-audit-function.md) |
 | GV.RR Roles and Responsibilities | Implemented | [Control ownership](control-ownership.md) |
 | GV.PO Policy | Implemented | [Security](https://app.pipointsolutions.com/security), [Privacy](https://app.pipointsolutions.com/privacy), [Incident Response](https://app.pipointsolutions.com/incident-response), [Business Continuity](https://app.pipointsolutions.com/business-continuity) |
-| GV.OV Oversight | Implemented | [Internal audit function](internal-audit-function.md), [2026-07-14 audit record](internal-audit-review-2026-07-14.md) |
+| GV.OV Oversight | Implemented | [Internal audit function](internal-audit-function.md), [2026-07-14 audit record](internal-audit-review-2026-07-14.md), [2026-09-08 data-flow review](public-listing-data-review-2026-09-08.md) |
 | GV.SC Supply Chain Risk Management | Implemented | [Vendor-risk management](vendor-risk-management.md), [Vendor Register](vendor-register.md), [Vendor Review Record](vendor-review-record-2026-07-14.md) |
 
 ## Identify
 
 | Category | Status | Public evidence |
 | --- | --- | --- |
-| ID.AM Asset Management | Implemented | [Vendor/technology inventory](vendor-risk-management.md#current-critical-provider-register-summary), [API architecture](smokeball-api-security.md) |
+| ID.AM Asset Management | Implemented | [Vendor/technology inventory](vendor-risk-management.md#current-critical-provider-register-summary), [API architecture](smokeball-api-security.md), [Published listing data flow](public-listing-data-review-2026-09-08.md) |
 | ID.RA Risk Assessment | Implemented | [Risk management](risk-management.md), [Vulnerability Disclosure](https://app.pipointsolutions.com/vulnerability-disclosure) |
-| ID.IM Improvement | Implemented | [Internal audit review](internal-audit-review-2026-07-14.md), [Incident Response](https://app.pipointsolutions.com/incident-response) |
+| ID.IM Improvement | Implemented | [Internal audit review](internal-audit-review-2026-07-14.md), [2026-09-08 data-flow review](public-listing-data-review-2026-09-08.md), [Incident Response](https://app.pipointsolutions.com/incident-response) |
 
 ## Protect
 
@@ -29,7 +29,7 @@ Status rule: **Implemented** means the category outcome exists in PI Point's cur
 | --- | --- | --- |
 | PR.AA Identity and Access Control | Implemented | [Security Policy](https://app.pipointsolutions.com/security), [API security](smokeball-api-security.md) |
 | PR.AT Awareness and Training | Implemented | [Secure-handling checklist](internal-audit-review-2026-07-14.md#secure-handling-checklist), [Vulnerability Disclosure](https://app.pipointsolutions.com/vulnerability-disclosure) |
-| PR.DS Data Security | Implemented | [Security Policy](https://app.pipointsolutions.com/security), [Privacy Policy](https://app.pipointsolutions.com/privacy), [API security](smokeball-api-security.md) |
+| PR.DS Data Security | Implemented | [Security Policy](https://app.pipointsolutions.com/security), [Privacy Policy](https://app.pipointsolutions.com/privacy), [API security](smokeball-api-security.md), [Published listing data flow](public-listing-data-review-2026-09-08.md) |
 | PR.PS Platform Security | Implemented | [Security Policy](https://app.pipointsolutions.com/security), [Provider evidence requirements](provider-console-attachments-required.md) |
 | PR.IR Infrastructure Resilience | Implemented | [Business Continuity](https://app.pipointsolutions.com/business-continuity), [Provider evidence requirements](provider-console-attachments-required.md) |
 | PR.MA Maintenance | Implemented | [Security Policy vulnerability-remediation targets](https://app.pipointsolutions.com/security), [Internal audit](internal-audit-function.md) |

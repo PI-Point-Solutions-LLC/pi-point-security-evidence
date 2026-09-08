@@ -1,6 +1,6 @@
 # PI Point Cybersecurity Risk Register — Sanitized External Version
 
-Register date: 2026-07-14
+Register date: 2026-09-08 (last full review 2026-07-14)
 
 Owner: PI Point security program owner
 
@@ -16,5 +16,6 @@ Review cadence: quarterly and after material incident, architecture, provider, d
 | R-006 | Critical provider outage or incident | GV.SC, PR.IR, DE.CM, RC.RP | Medium | High | Vendor review, monitoring, continuity/incident processes and backup evidence | Coordinate response, communicate and validate recovery | Mitigated / monitored |
 | R-007 | Integration data reaches optional AI | GV.RM, PR.DS | Low | High | Policy/architecture separate optional CRM AI from Smokeball data | Review on provider or data-flow change | Mitigated / monitored |
 | R-008 | Incident/recovery process is not exercised frequently enough | RS.MA, RS.IM, RC.RP, RC.IM | Medium | Medium | Policies, ownership, tabletop and review cadence | Repeat exercises and close corrective actions | Mitigated / ongoing |
+| R-009 | Published listing information reaches a wider audience than a member intended | GV.RM, ID.AM, PR.DS | Low–Medium | Medium | Per-field member-controlled visibility, personal residential address excluded from publication, non-production accounts structurally unpublishable, member-initiated withdrawal effective without a scheduled rebuild | Review on any change to published fields or discovery surface | Mitigated / monitored |
 
 This is the actual sanitized register supplied for due diligence. It omits exploit detail, customer information, credentials, provider identifiers and confidential remediation detail.
