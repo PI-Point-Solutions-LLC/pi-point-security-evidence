@@ -1,6 +1,6 @@
 # Security Control Ownership
 
-Reviewed: 2026-09-08
+Updated: 2026-12-08 (last owner-conducted review 2026-09-08)
 
 | Role | Accountable owner | Review cadence |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ Reviewed: 2026-09-08
 | Database/Edge Function security | PI Point owner | On change and quarterly evidence review |
 | Smokeball integration security | PI Point owner | On change, incident and quarterly evidence review |
 | Published listing data and member visibility settings | PI Point owner | On change to published fields or discovery surface, and quarterly |
+| Connected-application (API) access, permissions and rollout switch | PI Point owner | On change to permissions or connection flow, and quarterly |
 | Communications | PI Point owner, with legal/support assistance if retained | Incident/tabletop and annual contact review |
 
 Small-organization role consolidation is explicit. Objectivity safeguards are described in the [internal audit function](internal-audit-function.md).
