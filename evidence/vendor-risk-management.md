@@ -35,4 +35,4 @@ PI Point records each material provider's role, the information and workflows it
 | Cloudflare | Bot mitigation | [Cloudflare Trust Hub](https://www.cloudflare.com/trust-hub/) |
 | Legal-software integration partners | Authorized integrations | Partner-provided terms and security information |
 
-Public provider pages describe the provider's own controls. They do not show how any setting is configured in PI Point's account. Detailed evidence is maintained internally; see [Evidence available on request](provider-console-attachments-required.md).
+Public provider pages describe the provider's own controls. They do not show how any setting is configured in PI Point's account. Detailed evidence is maintained internally; see [Provider evidence requirements](provider-console-attachments-required.md).

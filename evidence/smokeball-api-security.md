@@ -1,35 +1,101 @@
-# Integration Security Summary
+# Smokeball API Security Evidence
 
-Prepared 2026-07-14 for a supplier questionnaire. Text revised 2026-12-09 to state its content more generally (documentation revision; not a review). The earlier version, which included source-file references, a source revision identifier and a code excerpt, remains in the repository history. The detailed technical record is maintained internally; controlled review can be considered on request, subject to confidentiality.
-
-The section headings below are retained so that references to them continue to work.
+Reviewed source provenance: private application repository, commit `c0d740c9231650cb4fd10db0b21561639985aebe`, plus subsequent Smokeball hardening work where identified. Full source is private; sanitized excerpts below contain no credentials or customer data.
 
 ## D1 — Use case and data scope
 
-PI Point's integration with the Smokeball legal-practice software supports authorized sign-in and launch from that software, access to Matter context, contacts and document information, PI Point assignments linked to a Matter, document exchange, messages, invoices and payments, and write-back. Data access is limited to the fields needed for those workflows.
+PI Point's Smokeball integration supports authorized OAuth/SSO/custom-action launches, Matter context, contacts, document metadata/content, PI Point assignments linked to a Matter, controlled document exchange, messages, invoices/payments and write-back.
 
-This summary describes design intent. It is not an independent verification of the current implementation.
+The shared integration types and field allowlists define minimized Matter, contact and document fields. Representative private-source paths:
+
+- `supabase/functions/_shared/smokeball.ts`
+- `supabase/functions/smokeball-list-matters/index.ts`
+- `supabase/functions/smokeball-get-matter/index.ts`
+- `supabase/functions/smokeball-list-matter-contacts/index.ts`
+- `supabase/functions/smokeball-list-matter-documents/index.ts`
+
+Sanitized representative field allowlist:
+
+```text
+Matter list: id, display number, description, status, updated timestamp,
+client identifier/name, and practice-area identifier/name.
+
+Contact list: identifier, Matter identifier/number, name components,
+relationship/type, primary email/phone, and updated timestamp.
+
+Document list: identifier, name/filename, type/content type, size,
+lock state, and lifecycle timestamps.
+```
+
+This public record corroborates design intent. Controlled full-source review or test-output attachment is required to corroborate the complete current implementation.
 
 ## D2 — Token and secret storage
 
-Integration authorization tokens are encrypted before they are stored in the database. The keys needed to decrypt them are held in server-side configuration and are not provided to browsers. This is consistent with the published [Security policy](https://app.pipointsolutions.com/security).
+The private source implements AES-GCM encryption of OAuth secrets before storage. Sanitized excerpt from `supabase/functions/_shared/smokeball.ts`:
+
+```typescript
+const key = await crypto.subtle.importKey(
+  "raw",
+  await crypto.subtle.digest("SHA-256", new TextEncoder().encode(secret)),
+  { name: "AES-GCM" },
+  false,
+  ["encrypt", "decrypt"],
+);
+
+const iv = crypto.getRandomValues(new Uint8Array(12));
+const ciphertext = await crypto.subtle.encrypt(
+  { name: "AES-GCM", iv },
+  key,
+  new TextEncoder().encode(value),
+);
+```
+
+The server-only connection schema stores `access_token_ciphertext` and `refresh_token_ciphertext`; the required encryption key is read from a server-side environment secret and is not returned to browser clients.
+
+Production corroboration requires the redacted Supabase secret-name and schema attachments listed in the [provider attachment register](provider-console-attachments-required.md).
 
 ## D3 — Backend-only request path
 
-Browsers do not call the partner's API directly or receive partner credentials. Requests pass through PI Point's server-side functions, which check authorization, retrieve the stored token where needed and make the call to the partner. Partner client credentials, token-encryption keys and database service credentials are held in server-side configuration.
+Architecture:
+
+```text
+Authorized browser user
+        |
+        | HTTPS request; PI Point session / signed launch context
+        v
+Supabase Edge Function
+        |
+        | validates authorization and retrieves/decrypts server-side token
+        | server-to-server HTTPS request
+        v
+Smokeball OAuth / API
+```
+
+Smokeball API key, client secret, token-encryption key, refresh token and Supabase service-role credential remain in backend runtime configuration. Representative private-source paths:
+
+- `supabase/functions/_shared/smokeball-config.ts`
+- `supabase/functions/smokeball-start-oauth/index.ts`
+- `supabase/functions/smokeball-oauth-callback/index.ts`
+- `supabase/functions/smokeball-get-matter/index.ts`
 
 ## D4 — Additional API safeguards
 
-Safeguards include:
+Documented/implemented safeguards include:
 
-- encrypted connections to production endpoints;
-- standard OAuth protections for the authorization flow;
-- signed, short-lived launch context;
-- authorization checks for the user, firm and Matter involved;
-- handling of partner rate limits and errors;
-- server-side handling of credentials;
-- practices intended to keep raw tokens and unnecessary sensitive content out of logs;
-- signed, short-lived access for document transfer;
-- separation of optional AI features from partner data, as stated in the [AI Usage policy](https://app.pipointsolutions.com/ai-usage-policy).
+- production HTTPS/TLS endpoints;
+- OAuth state, nonce and PKCE validation where applicable;
+- signed, short-lived Matter launch context;
+- tenant/user/Matter/assignment authorization and scoped database access;
+- API rate-limit/error handling;
+- server-only credentials and OAuth-token encryption;
+- redaction/avoidance of raw tokens, authorization headers and unnecessary sensitive payloads in logs;
+- controlled document transfer with signed/short-lived access paths;
+- AI separation: optional PI Point CRM AI does not use Smokeball Matter data.
 
-Related policies: [Security](https://app.pipointsolutions.com/security), [Vulnerability Disclosure](https://app.pipointsolutions.com/vulnerability-disclosure).
+Public policy corroboration:
+
+- [Security Policy](https://app.pipointsolutions.com/security)
+- [AI Usage Policy](https://app.pipointsolutions.com/ai-usage-policy)
+- [Vulnerability Disclosure](https://app.pipointsolutions.com/vulnerability-disclosure)
+
+Passing private integration-test output should be supplied as a redacted attachment if Smokeball requires operating evidence rather than design/source evidence alone.

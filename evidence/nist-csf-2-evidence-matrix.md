@@ -33,7 +33,7 @@ Revision note: tables published between July and September 2026 listed 25 catego
 | --- | --- | --- |
 | PR.AA Identity Management, Authentication, and Access Control | Access is restricted to authorized individuals and services under least-privilege principles, with multi-factor authentication used where supported. | [Security](https://app.pipointsolutions.com/security), [Privileged-access review](access-review-record-2026-07-14.md) |
 | PR.AT Awareness and Training | Secure-handling practices are documented, and a channel for reporting vulnerabilities is published. | [Secure-handling checklist](internal-audit-review-2026-07-14.md#secure-handling-checklist), [Vulnerability Disclosure](https://app.pipointsolutions.com/vulnerability-disclosure) |
-| PR.DS Data Security | Information is protected in transit and in storage using provider and application controls, and sensitive-data handling rules are documented. | [Security](https://app.pipointsolutions.com/security), [Privacy](https://app.pipointsolutions.com/privacy), [Integration security summary](smokeball-api-security.md) |
+| PR.DS Data Security | Information is protected in transit and in storage using provider and application controls, and sensitive-data handling rules are documented. | [Security](https://app.pipointsolutions.com/security), [Privacy](https://app.pipointsolutions.com/privacy), [Integration security evidence](smokeball-api-security.md) |
 | PR.PS Platform Security | Change-management and environment-separation practices are designed to reduce the risk of unauthorized changes and unintended exposure of sensitive information. Severity-based vulnerability remediation targets are published. | [Security](https://app.pipointsolutions.com/security) |
 | PR.IR Technology Infrastructure Resilience | PI Point relies on managed infrastructure providers and documents its continuity priorities. | [Business Continuity](https://app.pipointsolutions.com/business-continuity) |
 
@@ -62,4 +62,4 @@ Revision note: tables published between July and September 2026 listed 25 catego
 
 ## Assurance boundary
 
-Public documents describe PI Point's approach at a high level. They do not prove how any particular setting is configured, and they are not an independent assessment. Detailed evidence is maintained internally; see [Evidence available on request](provider-console-attachments-required.md).
+Public documents describe PI Point's approach at a high level. They do not prove how any particular setting is configured, and they are not an independent assessment. Detailed evidence is maintained internally; see [Provider evidence requirements](provider-console-attachments-required.md).

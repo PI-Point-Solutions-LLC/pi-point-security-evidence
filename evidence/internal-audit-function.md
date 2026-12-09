@@ -30,8 +30,10 @@ This is not an independent third-party audit, SOC examination, ISO certification
 
 ## Cadence
 
-- full NIST CSF evidence review: at least quarterly;
-- critical-supplier and privileged-access review: quarterly;
+Effective 2026-12-09 (prospective change), the full NIST CSF evidence review is held **annually**. Earlier versions of this page stated at least quarterly. The reason is practical: PI Point is a single-owner company, and a quarterly full review was not sustainable alongside operating the service. The change applies from 2026-12-09 forward and does not alter the dates of earlier reviews; the last full review remains 2026-07-14.
+
+- full NIST CSF evidence review: annually;
+- critical-supplier and privileged-access review: quarterly (unchanged at this date);
 - release and production verification: automatically or per release;
 - incident and recovery review: after an incident or exercise;
 - out-of-cycle review: after material architecture, integration, supplier, data-flow, threat or regulatory change.

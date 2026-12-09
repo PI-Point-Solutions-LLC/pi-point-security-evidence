@@ -4,7 +4,7 @@ Last owner-conducted review: 2026-09-08. Documentation text revised: 2026-12-09 
 
 | Role | Accountable owner | Review cadence |
 | --- | --- | --- |
-| Security program and internal review | PI Point owner | Quarterly and after material change |
+| Security program and internal review | PI Point owner | Annually (from 2026-12-09; previously quarterly) and after material change |
 | Incident lead | PI Point owner | After every incident or exercise |
 | Release approval | PI Point owner | Each production release |
 | Data and privacy owner | PI Point owner | Quarterly and after data-flow change |

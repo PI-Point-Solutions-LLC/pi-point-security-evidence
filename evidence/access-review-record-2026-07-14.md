@@ -22,4 +22,4 @@ Administrative access to source control, hosting, database and backend, payment,
 
 ## Result
 
-The review confirmed the documented named-account, least-privilege, server-side-secret and periodic-review model. This record contains no credential, secret or customer data. Provider configuration evidence is maintained internally; see [Evidence available on request](provider-console-attachments-required.md).
+The review confirmed the documented named-account, least-privilege, server-side-secret and periodic-review model. This record contains no credential, secret or customer data. Provider configuration evidence is maintained internally; see [Provider evidence requirements](provider-console-attachments-required.md).

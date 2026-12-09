@@ -20,4 +20,4 @@ Scope: critical and high-importance providers supporting PI Point and its integr
 
 The review found a risk-ranked supplier process and register in place. One integration-partner review was still in progress on the review date. Provider configuration evidence is maintained internally and would be shared only in redacted form.
 
-Related: [Provider summary](vendor-register.md), [Supplier risk management](vendor-risk-management.md), [Evidence available on request](provider-console-attachments-required.md).
+Related: [Provider summary](vendor-register.md), [Supplier risk management](vendor-risk-management.md), [Provider evidence requirements](provider-console-attachments-required.md).

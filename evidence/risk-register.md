@@ -2,7 +2,7 @@
 
 Last full management review: 2026-07-14. Summary text revised: 2026-12-09 (documentation revision; not a review).
 
-Owner: PI Point owner. Review cadence: quarterly and after material incident, architecture, provider, data-flow or threat change.
+Owner: PI Point owner. Review cadence: annually from 2026-12-09 (previously quarterly) and after material incident, architecture, provider, data-flow or threat change.
 
 This is a general summary of the risk areas PI Point considers. The detailed risk register, including ratings, open items and exceptions, is maintained internally and is not published. Earlier versions of this page showed ratings and status labels; they were removed on 2026-12-09 to limit disclosure, and the earlier versions remain in the repository history.
 

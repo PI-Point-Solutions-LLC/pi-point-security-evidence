@@ -19,7 +19,7 @@ Detailed security configurations, technical safeguards, assessment findings and 
 - [Management-led internal review function](evidence/internal-audit-function.md)
 - [Control ownership](evidence/control-ownership.md)
 - [Supplier risk management](evidence/vendor-risk-management.md) and [provider summary](evidence/vendor-register.md)
-- [Evidence available on request](evidence/provider-console-attachments-required.md)
+- [Provider evidence requirements](evidence/provider-console-attachments-required.md)
 
 ### Published policies
 
@@ -38,10 +38,10 @@ These records are kept as they were written on their dates. Where a later docume
 
 ### Supplier due-diligence references
 
-Records prepared for specific supplier-security questionnaires are retained for continuity. They reflect the answers given on their dates and are not updated retroactively.
+Records prepared for specific supplier-security questionnaires are retained exactly as they were given. They reflect the answers on their dates and are not updated retroactively.
 
 - [Supplier questionnaire evidence map, July 2026](evidence/smokeball-questionnaire-evidence-map.md)
-- [Integration security summary](evidence/smokeball-api-security.md)
+- [Integration security evidence](evidence/smokeball-api-security.md)
 
 ## Currency of this documentation
 
