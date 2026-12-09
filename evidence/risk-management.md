@@ -1,25 +1,25 @@
-# Cybersecurity Risk-Management Evidence
+# Cybersecurity Risk Management
 
-Reviewed: 2026-07-14
+Reviewed: 2026-07-14. Documentation text revised: 2026-12-09 (documentation revision; not a review).
 
-## Process
+## Approach
 
-PI Point identifies risks through architecture/change review, provider advisories, dependency audit, vulnerability reports, security tests, incident/tabletop analysis and vendor reviews. Risks are assessed for likelihood, impact, affected data/workflows and control effectiveness.
+PI Point identifies cybersecurity risks through architecture and change review, provider advisories, dependency alerts, vulnerability reports, testing, incident and exercise analysis and supplier reviews. Risks are assessed for likelihood, impact, the information and workflows affected, and the effectiveness of existing controls.
 
-Treatment options are remediate, mitigate, accept with rationale, stage for guarded treatment, transfer/provider-manage or mark not applicable. Owners, evidence and follow-up are reviewed quarterly and after material change or incident.
+Treatment options are to remediate, mitigate, accept with a recorded rationale, manage with a provider, or mark as not applicable. Owners, evidence and follow-up are reviewed periodically and after material change or incident.
 
-## Current sanitized risk summary
+## Risk areas considered
 
-| Risk area | Current treatment |
+| Risk area | General treatment approach |
 | --- | --- |
-| Evidence distributed across code/providers | Central public evidence map plus restricted operating evidence |
-| Privileged/provider access | Named accounts, least privilege, MFA where supported, quarterly review |
-| Dependency/application vulnerabilities | Risk-based remediation targets and release/security checks |
-| Integration tokens/secrets | Server-side secret management and application-layer token encryption |
-| Fragile database permission changes | Staged, tested batches with caller map, rollback and verification |
-| Critical vendor dependency | Risk-ranked register, review cadence, status/security evidence and incident coordination |
-| Incident and recovery readiness | Documented response/continuity policies, owners, exercises and follow-up |
+| Security evidence becoming stale or scattered | Periodic management review and dated records |
+| Privileged and provider access | Named accounts, least privilege, multi-factor authentication where supported, periodic access review |
+| Application and dependency vulnerabilities | Risk-based remediation targets and release checks |
+| Integration credentials and secrets | Server-side secret handling and encryption of stored integration tokens |
+| Changes to data-access rules | Controlled, tested change with rollback and verification |
+| Critical supplier dependency | Risk-ranked supplier review, status monitoring and incident coordination |
+| Incident and recovery readiness | Documented response and continuity policies, ownership, exercises and follow-up |
 
-## Disclosure boundary
+## Detail
 
-The [Sanitized Current Risk Register](risk-register.md) is publicly provided. A more detailed restricted export can be supplied under confidentiality only if Smokeball requests attack-path, provider-account or remediation detail that should not be published.
+Individual risk ratings, open items, exceptions and remediation plans are maintained internally and are not published. See the [public risk summary](risk-register.md).

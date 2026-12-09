@@ -1,19 +1,18 @@
 # Security Control Ownership
 
-Updated: 2026-12-08 (last owner-conducted review 2026-09-08)
+Last owner-conducted review: 2026-09-08. Documentation text revised: 2026-12-09 (documentation revision; not a review).
 
 | Role | Accountable owner | Review cadence |
 | --- | --- | --- |
-| Security program and internal audit | PI Point owner | Quarterly and after material change |
-| Incident lead | PI Point owner | After every incident/tabletop |
+| Security program and internal review | PI Point owner | Quarterly and after material change |
+| Incident lead | PI Point owner | After every incident or exercise |
 | Release approval | PI Point owner | Each production release |
-| Data/privacy owner | PI Point owner | Quarterly and after data-flow change |
-| Vendor-risk owner | PI Point owner | Quarterly for critical vendors |
+| Data and privacy owner | PI Point owner | Quarterly and after data-flow change |
+| Supplier-risk owner | PI Point owner | Quarterly for critical suppliers |
 | Privileged-access review | PI Point owner | Quarterly |
-| Database/Edge Function security | PI Point owner | On change and quarterly evidence review |
-| Smokeball integration security | PI Point owner | On change, incident and quarterly evidence review |
-| Published listing data and member visibility settings | PI Point owner | On change to published fields or discovery surface, and quarterly |
-| Connected-application (API) access, permissions and rollout switch | PI Point owner | On change to permissions or connection flow, and quarterly |
-| Communications | PI Point owner, with legal/support assistance if retained | Incident/tabletop and annual contact review |
+| Application and data-store security | PI Point owner | On change and quarterly evidence review |
+| Integration-partner security | PI Point owner | On change, incident and quarterly evidence review |
+| Published member information and visibility settings | PI Point owner | On change to published fields and quarterly |
+| Communications | PI Point owner, with legal or support assistance if retained | Incident, exercise and annual contact review |
 
-Small-organization role consolidation is explicit. Objectivity safeguards are described in the [internal audit function](internal-audit-function.md).
+PI Point is a single-owner company, so the accountable roles are consolidated in one person. The limits this places on objectivity are described in the [review function](internal-audit-function.md#objectivity-and-limits).
