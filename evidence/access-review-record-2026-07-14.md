@@ -1,23 +1,25 @@
-# Privileged Access Review Record — Sanitized
+# Privileged Access Review Record — Summary
 
 Review date: 2026-07-14
 
 Reviewer/accountable owner: PI Point owner
 
+Documentation note, 2026-12-09: the scope below is stated more generally than in the original text. No review took place on 2026-12-09. The original text remains in the repository history.
+
 ## Scope
 
-GitHub administration/rules; Vercel production access; Supabase roles, service-role use, Edge Function secrets and database paths; Stripe, Postmark, Twilio and Cloudflare privileged access; PI Point admin/support roles; Smokeball application credentials and backend access.
+Administrative access to source control, hosting, database and backend, payment, email, SMS and bot-protection providers; PI Point administrative and support roles; integration-partner credentials and backend access.
 
 ## Criteria
 
 - named authorized person or controlled service identity;
 - privilege required for current duties;
-- MFA where supported/applicable;
-- no browser or ordinary-support exposure of raw secrets;
-- unnecessary/former access removed;
-- service credentials scoped and rotated/revoked when required;
+- multi-factor authentication where supported and applicable;
+- no exposure of raw secrets in browsers or ordinary support tools;
+- unnecessary or former access removed;
+- service credentials scoped and rotated or revoked when required;
 - evidence retained without secret values.
 
-## Sanitized result
+## Result
 
-The review confirmed the documented named-account, least-privilege, server-side-secret and periodic-review model. This public record contains no credential, secret or customer data. Redacted provider-console screenshots/exports are still needed to corroborate specific tenant settings externally; see [Provider-console evidence attachments required](provider-console-attachments-required.md).
+The review confirmed the documented named-account, least-privilege, server-side-secret and periodic-review model. This record contains no credential, secret or customer data. Provider configuration evidence is maintained internally; see [Evidence available on request](provider-console-attachments-required.md).

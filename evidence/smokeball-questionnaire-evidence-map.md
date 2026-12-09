@@ -1,5 +1,7 @@
 # Smokeball Supplier Questionnaire Evidence Map
 
+> Historical record. This page was prepared on 2026-07-14 for a specific supplier questionnaire and is retained as written, except for this note. It reflects the answers given on that date. It is not a current statement of PI Point's practices; for those, see the [alignment overview](nist-csf-2-evidence-matrix.md). Two later changes affect the pages it links to: the linked documents were revised on 2026-12-09 to state their content more generally (the earlier versions remain in the repository history), and the NIST CSF table was corrected from 25 to the 22 categories of CSF 2.0. Where this record says that a linked page contains source excerpts or a status per category, that describes the page as it was on 2026-07-14.
+
 Prepared: 2026-07-14
 
 Every cited item below is either a public URL or is explicitly identified as requiring a separate redacted attachment. No private-repository link is presented as public evidence.
