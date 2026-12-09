@@ -1,5 +1,7 @@
 # Internal Security Audit Review Record
 
+> Documentation correction, 2026-12-09: this record is kept as written on 2026-07-14, except for this note. The count of 25 category outcomes below reflects a table that included three categories (PR.MA, RS.IM, RC.IM) that belong to NIST CSF 1.1 and are not categories of CSF 2.0, which has 22. The correction was made in the [alignment overview](nist-csf-2-evidence-matrix.md). No review took place on 2026-12-09, and this note changes none of the findings recorded on the review date.
+
 Review date: 2026-07-14
 
 Accountable reviewer: PI Point owner
