@@ -1,21 +1,21 @@
-# PI Point Cybersecurity Risk Register — Sanitized External Version
+# Cybersecurity Risk Summary
 
-Register date: 2026-09-08 (last full review 2026-07-14)
+Last full management review: 2026-07-14. Summary text revised: 2026-12-09 (documentation revision; not a review).
 
-Owner: PI Point security program owner
+Owner: PI Point owner. Review cadence: annually from 2026-12-09 (previously quarterly) and after material incident, architecture, provider, data-flow or threat change.
 
-Review cadence: quarterly and after material incident, architecture, provider, data-flow or threat change.
+This is a general summary of the risk areas PI Point considers. The detailed risk register, including ratings, open items and exceptions, is maintained internally and is not published. Earlier versions of this page showed ratings and status labels; they were removed on 2026-12-09 to limit disclosure, and the earlier versions remain in the repository history.
 
-| ID | Risk | CSF areas | Likelihood | Impact | Current controls | Treatment | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| R-001 | Security evidence becomes distributed or stale | GV.OV, GV.RM, ID.IM | Medium | Medium | Evidence matrix/repository, internal audit and dated reviews | Quarterly link/status review | Mitigated / monitored |
-| R-002 | Privileged or service access exceeds need | GV.OV, PR.AA | Low–Medium | High | Named accounts, least privilege, MFA where supported and access review | Quarterly review and incident-triggered revocation | Mitigated / monitored |
-| R-003 | Database permission change breaks workflows or creates unintended access | PR.AA, PR.DS, PR.PS | Medium | High | RLS, tests, staged changes, caller mapping, rollback and verification | Small tested batches; accept/stage only with rationale | Staged-sensitive |
-| R-004 | Application/dependency vulnerability affects production | ID.RA, PR.PS, PR.MA | Medium | High | Dependency/provider review, CI/release gates, intake and remediation targets | Critical 24–72h; High 7d; Medium 30d; Low 90d/maintenance | Mitigated / ongoing |
-| R-005 | OAuth/API credential exposure | PR.AA, PR.DS, RS.MI | Low–Medium | High | Server-side secrets, AES-GCM token encryption, restricted access and redacted logs | Rotate/revoke and investigate suspected exposure | Mitigated / monitored |
-| R-006 | Critical provider outage or incident | GV.SC, PR.IR, DE.CM, RC.RP | Medium | High | Vendor review, monitoring, continuity/incident processes and backup evidence | Coordinate response, communicate and validate recovery | Mitigated / monitored |
-| R-007 | Integration data reaches optional AI | GV.RM, PR.DS | Low | High | Policy/architecture separate optional CRM AI from Smokeball data | Review on provider or data-flow change | Mitigated / monitored |
-| R-008 | Incident/recovery process is not exercised frequently enough | RS.MA, RS.IM, RC.RP, RC.IM | Medium | Medium | Policies, ownership, tabletop and review cadence | Repeat exercises and close corrective actions | Mitigated / ongoing |
-| R-009 | Published listing information reaches a wider audience than a member intended | GV.RM, ID.AM, PR.DS | Low–Medium | Medium | Per-field member-controlled visibility, personal residential address excluded from publication, non-production accounts structurally unpublishable, member-initiated withdrawal effective without a scheduled rebuild | Review on any change to published fields or discovery surface | Mitigated / monitored |
+| ID | Risk area | CSF 2.0 categories considered | General treatment |
+| --- | --- | --- | --- |
+| R-001 | Security evidence becomes scattered or out of date | GV.OV, GV.RM, ID.IM | Periodic management review and dated records |
+| R-002 | Privileged or service access exceeds need | GV.OV, PR.AA | Named accounts, least privilege, periodic review and prompt revocation |
+| R-003 | Changes to data-access rules cause unintended access or disrupt workflows | PR.AA, PR.DS, PR.PS | Controlled, tested change with rollback and verification |
+| R-004 | Application or dependency vulnerability | ID.RA, PR.PS | Dependency and provider review, release checks and severity-based remediation targets |
+| R-005 | Exposure of integration credentials | PR.AA, PR.DS, RS.MI | Server-side secrets, encrypted token storage, restricted access, rotation or revocation on suspected exposure |
+| R-006 | Critical provider outage or incident | GV.SC, PR.IR, DE.CM, RC.RP | Supplier review, monitoring, continuity and incident processes |
+| R-007 | Integration data reaching optional AI features | GV.RM, PR.DS | Policy and design keep optional AI separate from connected legal-software data; review on provider or data-flow change |
+| R-008 | Incident and recovery processes not exercised often enough | RS.MA, ID.IM, RC.RP | Documented policies, ownership, exercises and follow-up |
+| R-009 | Published member information reaches a wider audience than intended | GV.RM, ID.AM, PR.DS | Member-controlled visibility settings and review when published fields change |
 
-This is the actual sanitized register supplied for due diligence. It omits exploit detail, customer information, credentials, provider identifiers and confidential remediation detail.
+This summary omits technical detail, customer information, credentials, provider identifiers and remediation detail.

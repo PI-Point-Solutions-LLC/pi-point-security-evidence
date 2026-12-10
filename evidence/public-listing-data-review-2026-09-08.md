@@ -1,5 +1,7 @@
 # Public Listing Data-Flow Review Record — Sanitized
 
+> Documentation note, 2026-12-09: a few sentences describing how publication and exclusion are implemented were stated more generally to limit technical disclosure. The review date, scope, criteria and conclusions are unchanged and no review took place on 2026-12-09. The earlier wording remains in the repository history.
+
 Review date: 2026-09-08
 
 Reviewer/accountable owner: PI Point owner
@@ -10,7 +12,7 @@ Type: out-of-cycle review, triggered under the documented cadence for a material
 
 ## Trigger
 
-PI Point began publishing individual member listing pages on its public website, discoverable through the public sitemap and open to search-engine indexing. The change alters the reach of member listing information and therefore requires review before the next scheduled quarterly cycle.
+PI Point began publishing individual member listing pages on its public website, discoverable by search engines. The change alters the reach of member listing information and therefore requires review before the next scheduled quarterly cycle.
 
 ## Scope
 
@@ -33,12 +35,12 @@ Personal residential street address is not a published field. Location is publis
 
 Contact channels beyond the business listing are off unless the member turns them on.
 
-Non-production and internal test accounts are excluded structurally: they are never issued a public listing address, so they cannot appear in the sitemap or resolve to a page. Members were notified of listing settings, and members joining are directed to review those settings.
+Non-production and internal test accounts are excluded by design from publication. Members were notified of listing settings, and members joining are directed to review those settings.
 
-Members can change visibility or withdraw at any time; listings are rendered so that a change is reflected without waiting for a scheduled rebuild.
+Members can change visibility or withdraw at any time; changes are reflected without waiting for a scheduled update.
 
 ## Conclusion
 
-Public listing publication operates within the documented per-field consent model, with personal residential address structurally excluded and non-production accounts structurally unpublishable. No change to the visibility model was required. This is management's internal assessment, not independent attestation or certification.
+Public listing publication operates within the documented per-field consent model, with personal residential address excluded and non-production accounts excluded from publication. No change to the visibility model was required. This is management's internal assessment, not independent attestation or certification.
 
 This public record contains no credential, secret, customer or member data.
